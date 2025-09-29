@@ -1,0 +1,7 @@
+streamlit
+openai>=1.30.0
+sqlalchemy
+fpdf2
+requests
+beautifulsoup4
+numpy
